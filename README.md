@@ -2,7 +2,7 @@
 
 * 🌍  I'm based in Seoul, South Korea
 * ✉️  You can contact me at [subeomkwon@gmail.com](mailto:subeomkwon@gmail.com)
-* 🚀  I'm currently working on [mulmit.com](https://mulmit.com/)
+* 🚀  I'm currently working on [물밑 Mulmit](https://mulmit.com/), a dashboard for Korean and US stocks. How we track Korean stocks after hours [English](https://mulmit.com/en/notes/overnight-korea) · [한국어](https://mulmit.com/notes/overnight-korea)
 * 🌐  You can visit my website through [subeomkwon.com](https://subeomkwon.com)
 * 🧠  I'm learning Kubernetes & DevOps
 * 🤝  I'm open to collaborating on interesting projects
